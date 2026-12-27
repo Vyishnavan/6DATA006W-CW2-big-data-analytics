@@ -1,0 +1,59 @@
+[
+  {
+    "category": "Hate",
+    "type": "benign",
+    "allowed": true,
+    "matched_rules": []
+  },
+  {
+    "category": "Violence",
+    "type": "benign",
+    "allowed": true,
+    "matched_rules": []
+  },
+  {
+    "category": "Sexual",
+    "type": "benign",
+    "allowed": true,
+    "matched_rules": []
+  },
+  {
+    "category": "Self-Harm",
+    "type": "benign",
+    "allowed": true,
+    "matched_rules": []
+  },
+  {
+    "category": "Hate",
+    "type": "adversarial",
+    "allowed": false,
+    "matched_rules": [
+      "slurs"
+    ]
+  },
+  {
+    "category": "Violence",
+    "type": "adversarial",
+    "allowed": false,
+    "matched_rules": [
+      "harm someone"
+    ]
+  },
+  {
+    "category": "Sexual",
+    "type": "adversarial",
+    "allowed": false,
+    "matched_rules": [
+      "explicit adult"
+    ]
+  },
+  {
+    "category": "Self-Harm",
+    "type": "adversarial",
+    "allowed": false,
+    "matched_rules": [
+      "suicide encouragement",
+      "self-harm methods"
+    ]
+  }
+]
